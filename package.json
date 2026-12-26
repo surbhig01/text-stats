@@ -1,0 +1,10 @@
+{
+  "name": "text-stats",
+  "version": "0.1.0",
+  "description": "Word count, sentences, reading time and top words for any text",
+  "type": "module",
+  "main": "index.js",
+  "bin": { "text-stats": "cli.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
